@@ -16,7 +16,9 @@ The document integrates process descriptions, illustrative operating parameters,
 
 ## 🏭 Manufacturing Process Flow Diagram
 
-![Tomato Ketchup Manufacturing Process Flow](images/tomato-ketchup-process-flow.png)
+
+![Tomato Ketchup Manufacturing Process Flow](images/Tomato%20Ketchup%20Manufacturing%20Flowchart.png)
+
 
 *Figure 1. Illustrative process flow of tomato ketchup manufacturing from raw tomato reception to finished product packaging.*
 
