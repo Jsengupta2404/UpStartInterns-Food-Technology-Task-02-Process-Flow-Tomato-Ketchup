@@ -6,7 +6,7 @@ This project illustrates the manufacturing process of tomato ketchup, from raw t
 
 ## Process Flow Diagram
 
-![Tomato Ketchup Manufacturing Flowchart](images/Tomato%20Ketchup%20Manufacturing%20Flowchart.png)
+![Tomato Ketchup Manufacturing Flowchart](Tomato%20Ketchup%20Manufacturing%20Flowchart.png)
 
 ## Key Areas Covered
 
