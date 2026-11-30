@@ -1,32 +1,73 @@
 
-# Tomato Ketchup Manufacturing Process Flow
-### UpStartInterns – Food Technology Internship | Task 02
+# 🍅 Tomato Ketchup Manufacturing Process Flow
 
-This project illustrates the manufacturing process of tomato ketchup, from raw tomato reception to final packaging, highlighting key processing steps, quality control checkpoints and food safety considerations.
+### From Fresh Tomatoes to a Shelf-Ready Product
 
-## Process Flow Diagram
+<p align="center">
+  <strong>UpStartInterns | Food Technology Internship | Task 02</strong>
+</p>
 
-![Tomato Ketchup Manufacturing Flowchart](Tomato%20Ketchup%20Manufacturing%20Flowchart.png)
+---
 
-## Key Areas Covered
+## 📖 About the Project
 
-- Raw material selection and inspection
-- Washing, crushing, pulping and refining
-- Concentration and formulation
-- Cooking and thermal processing
-- Quality control checkpoints
-- Filling, sealing and packaging
-- Food safety and process considerations
+This project presents an illustrative process flow of tomato ketchup manufacturing, tracing the journey from raw tomato selection to the final packaged product. It highlights the essential processing stages, quality checkpoints and food safety considerations involved in food production.
 
-## Project Report
+## 🏭 Manufacturing Process Flowchart
 
-[View the detailed PDF report](Task_02_Tomato_Ketchup_Process_Flow.pdf)
+<p align="center">
+  <img src="Tomato%20Ketchup%20Manufacturing%20Flowchart.png" alt="Tomato Ketchup Manufacturing Flowchart" width="100%">
+</p>
 
-## Project Details
+*An overview of the sequential stages involved in tomato ketchup processing.*
 
-- **Internship:** UpStartInterns – Food Technology Internship
-- **Task:** Task 02 – Process Flow for One Product
-- **Product:** Tomato Ketchup
-- **Focus:** Food Processing, Preservation, Quality Control and Food Safety
+---
 
-*Disclaimer: This is an illustrative educational project. Actual processing parameters require product-specific validation and compliance with applicable food safety regulations.*
+## 🔬 Process Highlights
+
+- **Raw Material Preparation:** Reception, sorting, washing and inspection of tomatoes.
+- **Pulp Processing:** Crushing, heating, pulping and refining.
+- **Concentration & Formulation:** Concentration of tomato pulp and incorporation of ingredients.
+- **Thermal Processing:** Cooking and appropriate heat treatment.
+- **Quality Assurance:** Quality checkpoints throughout processing.
+- **Packaging:** Filling, sealing, labelling and finished product handling.
+
+## 🧪 Quality & Food Safety Focus
+
+- Monitoring of physicochemical and product quality parameters.
+- Quality checkpoints during critical stages of processing.
+- Hygienic handling and contamination prevention.
+- Packaging integrity and finished-product inspection.
+- Process control and food safety considerations.
+
+## 📄 Project Report
+
+📎 [Download / View the Detailed PDF Report](Task_02_Tomato_Ketchup_Process_Flow.pdf)
+
+📎 [Word Document](Task_02_Tomato_Ketchup_Process_Flow.docx)
+
+---
+
+## 🎓 Project Information
+
+| | Details |
+|---|---|
+| **Internship** | UpStartInterns – Food Technology Internship |
+| **Project Task** | Task 02 – Process Flow for One Product |
+| **Product** | Tomato Ketchup |
+| **Domain** | Food Processing & Preservation |
+| **Focus** | Process Flow, Quality Control & Food Safety |
+| **Prepared by** | Jeet Sengupta |
+
+---
+
+### 👨‍🔬 Author
+
+**Jeet Sengupta**  
+Microbiology Graduate | Food Technology Trainee
+
+📅 **Project Date:** 30 November 2026
+
+---
+
+<sub>Disclaimer: This project is an illustrative educational exercise. Actual industrial processing parameters must be established through product-specific validation, equipment considerations and applicable food safety regulations.</sub>
